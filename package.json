@@ -1,0 +1,25 @@
+{
+  "name": "dsh-compact-layout",
+  "version": "0.1.25",
+  "description": "Compacts the sidebar and composer and adds four Catppuccin palettes to DeepSeek Harness.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Xxxhite/dsh-compact-layout.git"
+  },
+  "keywords": ["dsh-plugin", "deepseek-harness", "layout", "catppuccin"],
+  "type": "module",
+  "engines": { "dsh": ">=0.3.0-rc.2 <0.4.0" },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-primitives", "@deepseek-ai/dsh-client-ui-theme"]
+    }
+  }
+}
