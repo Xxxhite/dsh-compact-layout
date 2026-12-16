@@ -1,6 +1,6 @@
 {
   "name": "dsh-compact-layout",
-  "version": "0.1.29",
+  "version": "0.1.31",
   "description": "Compacts the sidebar and composer and adds four Catppuccin themes to DeepSeek Harness.",
   "license": "MIT",
   "repository": {

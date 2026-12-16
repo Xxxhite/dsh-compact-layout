@@ -498,7 +498,10 @@ html[data-windows-titlebar] [data-dsh-compact-layout]
 
 html[data-windows-titlebar] [data-dsh-compact-layout] [data-sidebar-collapsed]
   > [class$="_sidebarCol"] :is([class$="_root"], [class*="_root "]):has(> [class$="_logoRow"]) {
-  inline-size: var(--compact-sidebar-rail-width);
+  /* The host animates the outer grid track from the wide width to the rail
+     width. Fill that shrinking track instead of snapping to 56px, so the rail
+     background and icons follow the transition without a blank gap. */
+  inline-size: 100%;
   padding: 9px 10px 8px;
   overflow-y: auto;
   scrollbar-width: none;
@@ -570,6 +573,7 @@ html[data-windows-titlebar] [data-dsh-compact-layout] [data-sidebar-collapsed] >
 html[data-windows-titlebar] [data-dsh-compact-layout] [data-sidebar-collapsed] > [class$="_sidebarCol"]
   :is([class$="_regionArea"], [class$="_footArea"]) {
   display: flex;
+  align-items: center;
 }
 
 html[data-windows-titlebar] [data-dsh-compact-layout] [data-sidebar-collapsed] > [class$="_sidebarCol"]
