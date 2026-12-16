@@ -13,78 +13,126 @@ window.__ModuleLoader__.load({
     const palettes = {
       latte: {
         label: 'Latte',
-        crust: '#dce0e8',
-        mantle: '#e6e9ef',
-        base: '#eff1f5',
-        'surface-0': '#ccd0da',
-        'surface-1': '#bcc0cc',
-        'subtext-0': '#6c6f85',
-        'subtext-1': '#5c5f77',
-        text: '#4c4f69',
-        muted: '#6c6f85',
+        rosewater: '#dc8a78',
+        flamingo: '#dd7878',
+        pink: '#ea76cb',
+        mauve: '#8839ef',
+        red: '#d20f39',
+        maroon: '#e64553',
+        peach: '#fe640b',
+        yellow: '#df8e1d',
+        green: '#40a02b',
+        teal: '#179299',
+        sky: '#04a5e5',
+        sapphire: '#209fb5',
         blue: '#1e66f5',
         lavender: '#7287fd',
-        green: '#40a02b',
-        mauve: '#8839ef',
-        peach: '#fe640b',
-        teal: '#179299',
+        text: '#4c4f69',
+        'subtext-1': '#5c5f77',
+        'subtext-0': '#6c6f85',
+        'overlay-2': '#7c7f93',
+        muted: '#6c6f85',
+        'overlay-1': '#8c8fa1',
+        'overlay-0': '#9ca0b0',
+        'surface-2': '#acb0be',
+        'surface-1': '#bcc0cc',
+        'surface-0': '#ccd0da',
+        base: '#eff1f5',
+        mantle: '#e6e9ef',
+        crust: '#dce0e8',
         'on-accent': '#eff1f5',
       },
       frappe: {
         label: 'Frappé',
-        crust: '#232634',
-        mantle: '#292c3c',
-        base: '#303446',
-        'surface-0': '#414559',
-        'surface-1': '#51576d',
-        'subtext-0': '#a5adce',
-        'subtext-1': '#b5bfe2',
-        text: '#c6d0f5',
-        muted: '#949cbb',
+        rosewater: '#f2d5cf',
+        flamingo: '#eebebe',
+        pink: '#f4b8e4',
+        mauve: '#ca9ee6',
+        red: '#e78284',
+        maroon: '#ea999c',
+        peach: '#ef9f76',
+        yellow: '#e5c890',
+        green: '#a6d189',
+        teal: '#81c8be',
+        sky: '#99d1db',
+        sapphire: '#85c1dc',
         blue: '#8caaee',
         lavender: '#babbf1',
-        green: '#a6d189',
-        mauve: '#ca9ee6',
-        peach: '#ef9f76',
-        teal: '#81c8be',
+        text: '#c6d0f5',
+        'subtext-1': '#b5bfe2',
+        'subtext-0': '#a5adce',
+        'overlay-2': '#949cbb',
+        muted: '#949cbb',
+        'overlay-1': '#838ba7',
+        'overlay-0': '#737994',
+        'surface-2': '#626880',
+        'surface-1': '#51576d',
+        'surface-0': '#414559',
+        base: '#303446',
+        mantle: '#292c3c',
+        crust: '#232634',
         'on-accent': '#232634',
       },
       macchiato: {
         label: 'Macchiato',
-        crust: '#181926',
-        mantle: '#1e2030',
-        base: '#24273a',
-        'surface-0': '#363a4f',
-        'surface-1': '#494d64',
-        'subtext-0': '#a5adcb',
-        'subtext-1': '#b8c0e0',
-        text: '#cad3f5',
-        muted: '#939ab7',
+        rosewater: '#f4dbd6',
+        flamingo: '#f0c6c6',
+        pink: '#f5bde6',
+        mauve: '#c6a0f6',
+        red: '#ed8796',
+        maroon: '#ee99a0',
+        peach: '#f5a97f',
+        yellow: '#eed49f',
+        green: '#a6da95',
+        teal: '#8bd5ca',
+        sky: '#91d7e3',
+        sapphire: '#7dc4e4',
         blue: '#8aadf4',
         lavender: '#b7bdf8',
-        green: '#a6da95',
-        mauve: '#c6a0f6',
-        peach: '#f5a97f',
-        teal: '#8bd5ca',
+        text: '#cad3f5',
+        'subtext-1': '#b8c0e0',
+        'subtext-0': '#a5adcb',
+        'overlay-2': '#939ab7',
+        muted: '#939ab7',
+        'overlay-1': '#8087a2',
+        'overlay-0': '#6e738d',
+        'surface-2': '#5b6078',
+        'surface-1': '#494d64',
+        'surface-0': '#363a4f',
+        base: '#24273a',
+        mantle: '#1e2030',
+        crust: '#181926',
         'on-accent': '#181926',
       },
       mocha: {
         label: 'Mocha',
-        crust: '#11111b',
-        mantle: '#181825',
-        base: '#1e1e2e',
-        'surface-0': '#313244',
-        'surface-1': '#45475a',
-        'subtext-0': '#a6adc8',
-        'subtext-1': '#bac2de',
-        text: '#cdd6f4',
-        muted: '#9399b2',
+        rosewater: '#f5e0dc',
+        flamingo: '#f2cdcd',
+        pink: '#f5c2e7',
+        mauve: '#cba6f7',
+        red: '#f38ba8',
+        maroon: '#eba0ac',
+        peach: '#fab387',
+        yellow: '#f9e2af',
+        green: '#a6e3a1',
+        teal: '#94e2d5',
+        sky: '#89dceb',
+        sapphire: '#74c7ec',
         blue: '#89b4fa',
         lavender: '#b4befe',
-        green: '#a6e3a1',
-        mauve: '#cba6f7',
-        peach: '#fab387',
-        teal: '#94e2d5',
+        text: '#cdd6f4',
+        'subtext-1': '#bac2de',
+        'subtext-0': '#a6adc8',
+        'overlay-2': '#9399b2',
+        muted: '#9399b2',
+        'overlay-1': '#7f849c',
+        'overlay-0': '#6c7086',
+        'surface-2': '#585b70',
+        'surface-1': '#45475a',
+        'surface-0': '#313244',
+        base: '#1e1e2e',
+        mantle: '#181825',
+        crust: '#11111b',
         'on-accent': '#11111b',
       },
     };
@@ -95,34 +143,250 @@ window.__ModuleLoader__.load({
       return `body[data-dsh-compact-layout][data-dsh-compact-palette="${id}"] {\n${variables}\n}`;
     }).join('\n');
 
+    function parseHexColor(hex) {
+      const value = Number.parseInt(hex.slice(1), 16);
+      return [(value >> 16) & 0xff, (value >> 8) & 0xff, value & 0xff];
+    }
+    function mixHexColors(from, to, weight) {
+      const a = parseHexColor(from);
+      const b = parseHexColor(to);
+      const channels = a.map((channel, index) => Math.round(channel + (b[index] - channel) * weight));
+      return `#${channels.map(channel => channel.toString(16).padStart(2, '0')).join('')}`;
+    }
+    function relativeLuminance(hex) {
+      const [r, g, b] = parseHexColor(hex).map(channel => {
+        const value = channel / 255;
+        return value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4;
+      });
+      return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+    }
+    function contrastRatio(a, b) {
+      const first = relativeLuminance(a);
+      const second = relativeLuminance(b);
+      return (Math.max(first, second) + 0.05) / (Math.min(first, second) + 0.05);
+    }
+    /**
+     * Keep the Catppuccin hue but walk it toward the palette's ink colour until
+     * the foreground clears WCAG AA/UI contrast on every supplied surface.
+     */
+    function readableColor(color, ink, backgrounds, minimum = 4.5) {
+      if (backgrounds.every(background => contrastRatio(color, background) >= minimum)) return color;
+      for (let weight = 0.04; weight <= 1; weight += 0.04) {
+        const candidate = mixHexColors(color, ink, weight);
+        if (backgrounds.every(background => contrastRatio(candidate, background) >= minimum)) return candidate;
+      }
+      return ink;
+    }
+
+    /**
+     * Translate one Catppuccin palette into the host's semantic design tokens.
+     * The host theme service applies these through `theme.overrideTokens`, so
+     * they follow the active color scheme and compose with other token layers.
+     */
+    function buildTokens(c) {
+      const mix = (percent, color, ground) => `color-mix(in srgb, ${color} ${percent}%, ${ground})`;
+      const alpha = (percent, color) => `color-mix(in srgb, ${color} ${percent}%, transparent)`;
+      const textGrounds = [c.base, c.mantle, c['surface-0']];
+      const secondaryText = readableColor(c['subtext-1'], c.text, textGrounds);
+      const tertiaryText = readableColor(c['subtext-0'], c.text, textGrounds);
+      const captionText = readableColor(c.muted, c.text, textGrounds);
+      const linkColor = readableColor(c.blue, c.text, textGrounds);
+      const accentHover = mixHexColors(linkColor, c.text, 0.12);
+      const warnTint = mixHexColors(c.peach, c.base, 0.82);
+      const successTint = mixHexColors(c.green, c.base, 0.82);
+      const errorTint = mixHexColors(c.red, c.base, 0.82);
+      const warnColor = readableColor(c.peach, c.text, [c.base, c.mantle, warnTint]);
+      const warnSecondary = readableColor(mixHexColors(c.peach, c.base, 0.2), c.text, [c.base, c.mantle, warnTint]);
+      const errorColor = readableColor(c.red, c.text, [c.base, c.mantle, errorTint]);
+      const errorSecondary = readableColor(mixHexColors(c.red, c.base, 0.2), c.text, [c.base, c.mantle, errorTint]);
+      const successColor = readableColor(c.green, c.text, [c.base, c.mantle, successTint]);
+      const successSecondary = readableColor(mixHexColors(c.green, c.base, 0.2), c.text, [c.base, c.mantle, successTint]);
+      const doneColor = readableColor(c.mauve, c.text, [c.base, c.mantle]);
+      const focusRing = readableColor(c.lavender, c.text, textGrounds, 3);
+      const shikiConstant = readableColor(c.peach, c.text, [c.mantle]);
+      const shikiString = readableColor(c.green, c.text, [c.mantle]);
+      const shikiComment = readableColor(c.muted, c.text, [c.mantle]);
+      const shikiKeyword = readableColor(c.mauve, c.text, [c.mantle]);
+      const shikiFunction = readableColor(c.blue, c.text, [c.mantle]);
+      const shikiTeal = readableColor(c.teal, c.text, [c.mantle]);
+      const shikiPunctuation = readableColor(c['subtext-1'], c.text, [c.mantle]);
+      return {
+        // Surfaces
+        '--dsw-alias-bg-base': c.base,
+        '--dsw-alias-bg-layer-1': c.mantle,
+        '--dsw-alias-bg-layer-2': c['surface-0'],
+        '--dsw-alias-bg-layer-3': c['surface-1'],
+        '--dsw-alias-bg-overlay': c['surface-0'],
+        '--dsw-alias-bg-module-platform': c.mantle,
+        '--dsw-alias-bg-multi-select': c.mantle,
+        '--dsw-alias-bg-document-preview': c.mantle,
+        '--dsw-alias-bg-document-selection': alpha(40, c.blue),
+        '--dsw-alias-bg-presentation-stage': c.crust,
+        '--dsw-alias-bg-skeleton': alpha(8, c.text),
+        '--dsw-specific-sidebar-fill': c.mantle,
+        '--dsw-specific-bubble': c['surface-0'],
+        '--dsw-specific-bubble-highlight': c['surface-1'],
+        '--dsw-specific-input-major': c['surface-0'],
+        '--dsw-specific-login-input': c.mantle,
+        '--dsw-specific-selector': c['surface-0'],
+        '--dsw-specific-tip': c['surface-1'],
+        '--dsw-specific-guide-hero': c['surface-0'],
+        '--dsw-specific-sidebar-nav-item-active': c['surface-0'],
+        '--dsw-specific-sidebar-nav-item-active-accent': c['surface-1'],
+        '--dsw-specific-file-upload-track': alpha(8, c.text),
+        '--dsw-specific-sidebar-right-flash': c.text,
+
+        // Text, links, and icons
+        '--dsw-alias-label-primary': c.text,
+        '--dsw-alias-label-secondary': secondaryText,
+        '--dsw-alias-label-tertiary': tertiaryText,
+        '--dsw-alias-label-caption': captionText,
+        '--dsw-alias-label-primary-inverted': c['on-accent'],
+        '--dsw-alias-label-on-color': c['on-accent'],
+        '--dsw-alias-label-primary-foreground': c['on-accent'],
+        '--dsw-alias-label-primary-bluish': c.text,
+        '--dsw-alias-label-primary-dimmed': secondaryText,
+        '--dsw-alias-label-dimmed': c['overlay-0'],
+        '--dsw-alias-label-shimmer': alpha(45, c.text),
+        '--dsw-alias-label-document-preview': secondaryText,
+        '--dsw-alias-label-deep-diving': linkColor,
+        '--dsw-alias-label-deep-diving-shimmer': mix(65, c.lavender, c.blue),
+        '--dsw-alias-link': linkColor,
+        '--dsw-alias-menu-icon': secondaryText,
+
+        // Brand and controls
+        '--dsw-alias-brand-primary': c.text,
+        '--dsw-alias-brand-primary-invert': c.text,
+        '--dsw-alias-brand-text': c.text,
+        '--dsw-alias-brand-primary-new-colorprimary-new-color': linkColor,
+        '--dsw-alias-button-elevated-fill': c['surface-0'],
+        '--dsw-alias-button-floating-fill': c.mantle,
+        '--dsw-alias-button-floating-hover': c['surface-0'],
+        '--dsw-alias-interactive-bg-hover': c['surface-0'],
+        '--dsw-alias-interactive-bg-active': c['surface-1'],
+        '--dsw-alias-interactive-bg-hover-solid': c['surface-0'],
+        '--dsw-alias-interactive-bg-hover-accent': alpha(22, c.blue),
+        '--dsw-alias-interactive-bg-hover-danger': alpha(15, c.red),
+        '--dsw-alias-button-ghost-active-fill': c['surface-0'],
+        '--dsw-alias-button-ghost-active-border': c['surface-1'],
+        '--dsw-alias-button-ghost-active-hover': c['surface-1'],
+        '--dsw-alias-button-primary-fill': linkColor,
+        '--dsw-alias-button-primary-hover': accentHover,
+        '--dsw-alias-button-primary-dimmed': c['surface-0'],
+        '--dsw-alias-button-info-fill': linkColor,
+        '--dsw-alias-button-info-hover': accentHover,
+        '--dsw-alias-button-contrast-fill': c.text,
+        '--dsw-alias-appearance-selected-fill': c['surface-0'],
+        '--dsw-alias-appearance-selected-border': c['surface-1'],
+        '--dsw-focus-ring-color': focusRing,
+
+        // Borders
+        '--dsw-alias-border-l1': c['surface-0'],
+        '--dsw-alias-border-l2': c['surface-0'],
+        '--dsw-alias-border-l3': c['surface-0'],
+        '--dsw-alias-border-l4': c['surface-1'],
+        '--dsw-alias-border-l2-darkmode-thin': c['surface-0'],
+        '--dsw-alias-border-selected': c['overlay-0'],
+
+        // Cards, menus, and overlays
+        '--dsw-menu-surface-fill': c.mantle,
+        '--dsw-specific-menu': c.mantle,
+        '--dsw-alias-card-fill': c['surface-0'],
+        '--dsw-alias-card-fill-hover': c['surface-1'],
+        '--dsw-alias-card-tile-fill': alpha(5, c.text),
+        '--dsw-alias-hovercard-bg': c['surface-0'],
+        '--dsw-alias-hovercard-label-primary': c.text,
+        '--dsw-alias-hovercard-label-secondary': tertiaryText,
+        '--dsw-alias-hovercard-label-tertiary': captionText,
+        '--dsw-alias-hovercard-state-done': doneColor,
+        '--dsw-alias-hovercard-state-error': errorColor,
+        '--dsw-alias-toast-bg': c['surface-1'],
+        '--dsw-alias-toast-label': c.text,
+        '--dsw-alias-toast-action': linkColor,
+        '--dsw-alias-tooltip-bg': c['surface-1'],
+        '--dsw-alias-tooltip-label': c.text,
+        '--dsw-alias-tooltip-key-bg': mix(82, c['surface-1'], c.text),
+        '--dsw-alias-menu-group-header-fill': alpha(94, c['surface-1']),
+        '--dsw-alias-switch-thumb': tertiaryText,
+        '--dsw-alias-turn-trigger-bg': c['surface-0'],
+        '--dsw-alias-turn-trigger-bg-hover': c['surface-1'],
+        '--dsw-alias-trajectory-accent': linkColor,
+
+        // Markdown and code
+        '--dsw-alias-markdown-code-block': c.mantle,
+        '--dsw-alias-markdown-code-block-banner': mix(45, c['surface-0'], c.mantle),
+        '--dsw-alias-markdown-inline-code': c['surface-0'],
+        '--dsw-alias-markdown-code-segment-selected': c['surface-0'],
+        '--dsw-alias-markdown-code-segment-unselected': c.mantle,
+        '--dsw-alias-markdown-citation': c['surface-0'],
+        '--dsw-alias-markdown-placeholder': c['surface-0'],
+        '--dsw-alias-markdown-tag': c['surface-0'],
+        '--shiki-foreground': c.text,
+        '--shiki-background': c.mantle,
+        '--shiki-token-constant': shikiConstant,
+        '--shiki-token-string': shikiString,
+        '--shiki-token-comment': shikiComment,
+        '--shiki-token-keyword': shikiKeyword,
+        '--shiki-token-parameter': shikiConstant,
+        '--shiki-token-function': shikiFunction,
+        '--shiki-token-string-expression': shikiTeal,
+        '--shiki-token-punctuation': shikiPunctuation,
+        '--shiki-token-link': shikiFunction,
+
+        // JSON inspector and charts
+        '--dsw-alias-json-tree-hover': alpha(5, c.text),
+        '--dsw-alias-json-tree-icon': captionText,
+        '--dsw-alias-json-tree-keyword': shikiKeyword,
+        '--dsw-alias-json-tree-number': shikiConstant,
+        '--dsw-alias-json-tree-property': shikiTeal,
+        '--dsw-alias-json-tree-punctuation': shikiPunctuation,
+        '--dsw-alias-json-tree-string': shikiString,
+        '--dsw-alias-chart-messages': c.blue,
+        '--dsw-alias-chart-system': c['overlay-0'],
+        '--dsw-alias-chart-tools': c.mauve,
+
+        // Scrollbars and illustrations
+        '--dsw-alias-scrollbar-bg-l1': c['surface-0'],
+        '--dsw-alias-scrollbar-bg-l2': c['surface-1'],
+        '--dsw-alias-scrollbar-hover-l1': c['surface-1'],
+        '--dsw-alias-scrollbar-hover-l2': c['surface-1'],
+        '--dsw-alias-illustration-background': c.base,
+        '--dsw-alias-illustration-backing': c['surface-0'],
+        '--dsw-alias-illustration-detail': c['surface-1'],
+        '--dsw-alias-illustration-inset': c['surface-0'],
+        '--dsw-alias-illustration-shadow': c['surface-0'],
+        '--dsw-alias-illustration-surface': c['surface-0'],
+
+        // Semantic states and diffs
+        '--dsw-alias-state-business-primary': linkColor,
+        '--dsw-alias-state-business-tertiary': mix(18, c.blue, c.base),
+        '--dsw-alias-state-success-primary': successColor,
+        '--dsw-alias-state-success-secondary': successSecondary,
+        '--dsw-alias-state-success-tertiary': mix(18, c.green, c.base),
+        '--dsw-alias-state-done-primary': doneColor,
+        '--dsw-alias-state-error-primary': errorColor,
+        '--dsw-alias-state-error-secondary': errorSecondary,
+        '--dsw-alias-state-warn-primary': warnColor,
+        '--dsw-alias-state-warn-secondary': warnSecondary,
+        '--dsw-alias-state-warn-tertiary': mix(18, c.peach, c.base),
+        '--dsw-alias-state-warn-label': warnColor,
+        '--dsw-alias-state-idle-primary': c['overlay-0'],
+        '--dsw-alias-code-diff-added': alpha(12, c.green),
+        '--dsw-alias-code-diff-deleted': alpha(12, c.red),
+        '--dsw-alias-file-diff-added-bg': alpha(12, c.green),
+        '--dsw-alias-file-diff-added-gutter': alpha(6, c.green),
+        '--dsw-alias-file-diff-added-marker': c.green,
+        '--dsw-alias-file-diff-deleted-bg': alpha(12, c.red),
+        '--dsw-alias-file-diff-deleted-gutter': alpha(6, c.red),
+        '--dsw-alias-file-diff-deleted-marker': c.red,
+      };
+    }
+    const paletteTokens = Object.fromEntries(
+      Object.entries(palettes).map(([id, palette]) => [id, buildTokens(palette)]),
+    );
+
     const css = `
 ${paletteStyles}
-
-body[data-dsh-compact-layout][data-dsh-compact-palette] {
-  --dsw-alias-bg-base: var(--compact-palette-base) !important;
-  --dsw-alias-bg-layer-1: var(--compact-palette-mantle) !important;
-  --dsw-alias-bg-layer-2: var(--compact-palette-surface-0) !important;
-  --dsw-alias-bg-layer-3: var(--compact-palette-surface-1) !important;
-  --dsw-alias-bg-module-platform: var(--compact-palette-mantle) !important;
-  --dsw-specific-sidebar-fill: var(--compact-palette-mantle) !important;
-  --dsw-alias-label-primary: var(--compact-palette-text) !important;
-  --dsw-alias-label-secondary: var(--compact-palette-subtext-1) !important;
-  --dsw-alias-label-tertiary: var(--compact-palette-subtext-0) !important;
-  --dsw-alias-label-caption: var(--compact-palette-muted);
-  --dsw-alias-label-primary-inverted: var(--compact-palette-on-accent);
-  --dsw-alias-border-l1: var(--compact-palette-surface-0);
-  --dsw-alias-border-l2: var(--compact-palette-surface-0);
-  --dsw-alias-border-l3: var(--compact-palette-surface-0);
-  --dsw-alias-border-l4: var(--compact-palette-surface-1);
-  --dsw-alias-button-elevated-fill: var(--compact-palette-surface-0);
-  --dsw-alias-button-floating-fill: var(--compact-palette-mantle);
-  --dsw-alias-button-floating-hover: var(--compact-palette-surface-0);
-  --dsw-alias-interactive-bg-hover: var(--compact-palette-surface-0);
-  --dsw-alias-state-business-primary: var(--compact-palette-blue);
-  --dsw-alias-state-success-primary: var(--compact-palette-green);
-  --dsw-focus-ring-color: var(--compact-palette-lavender);
-  --dsh-content-font-size: 13px !important;
-}
 
 [data-dsh-compact-palette-picker] {
   display: flex;
@@ -160,7 +424,6 @@ body[data-dsh-compact-layout][data-dsh-compact-palette] {
 
 .dsh-compact-palette-menu {
   --dsw-radius-lg: 10px;
-  --dsw-menu-surface-fill: var(--compact-palette-mantle);
   --dsw-menu-backdrop-filter: none;
 }
 
@@ -176,7 +439,7 @@ body[data-dsh-compact-layout][data-dsh-compact-palette] {
 /* Windows draws the caption and the shell on their own frame surfaces. */
 html[data-windows-titlebar] [data-dsh-compact-layout][data-dsh-compact-palette]
   [class$="_frame"]:has(> [data-shell-bottom]) {
-  background-color: var(--compact-palette-mantle);
+  background-color: var(--dsw-specific-sidebar-fill, var(--compact-palette-mantle));
 }
 
 html[data-windows-titlebar] [data-dsh-compact-layout][data-dsh-compact-palette]
@@ -184,12 +447,12 @@ html[data-windows-titlebar] [data-dsh-compact-layout][data-dsh-compact-palette]
 [data-dsh-compact-layout][data-dsh-compact-palette] [class$="_sidebarCol"],
 [data-dsh-compact-layout][data-dsh-compact-palette]
   :is([class$="_root"], [class*="_root "]):has([data-sidebar-scrollport]) {
-  background-color: var(--compact-palette-mantle);
+  background-color: var(--dsw-specific-sidebar-fill, var(--compact-palette-mantle));
 }
 
 [data-dsh-compact-layout][data-dsh-compact-palette] [class$="_centerCol"],
 [data-dsh-compact-layout][data-dsh-compact-palette] [class$="_root"]:has([data-conversation-variant="main"]) {
-  background-color: var(--compact-palette-base);
+  background-color: var(--dsw-alias-bg-base, var(--compact-palette-base));
 }
 
 html[data-windows-titlebar] [data-dsh-compact-layout] [class$="_centerCol"] {
@@ -391,33 +654,16 @@ html[data-windows-titlebar] [data-dsh-compact-layout]
   display: none;
 }
 
-/* Chat Markdown uses the native Shiki CSS-variable theme. Keep the renderer
-   and its toolbar and use the Macchiato palette for the reading surfaces. */
-body[data-dsh-compact-layout][data-dsh-compact-palette] [data-conversation-variant="main"] {
-  --dsw-alias-markdown-code-block: var(--compact-palette-mantle);
-  --dsw-alias-markdown-code-block-banner: color-mix(in srgb, var(--compact-palette-surface-0) 45%, var(--compact-palette-mantle));
-  --dsw-alias-markdown-inline-code: var(--compact-palette-surface-0);
-  --shiki-foreground: var(--compact-palette-text);
-  --shiki-background: var(--dsw-alias-markdown-code-block);
-  --shiki-token-constant: var(--compact-palette-peach);
-  --shiki-token-string: var(--compact-palette-green);
-  --shiki-token-comment: var(--compact-palette-muted);
-  --shiki-token-keyword: var(--compact-palette-mauve);
-  --shiki-token-parameter: var(--compact-palette-peach);
-  --shiki-token-function: var(--compact-palette-blue);
-  --shiki-token-string-expression: var(--compact-palette-teal);
-  --shiki-token-punctuation: var(--compact-palette-subtext-1);
-  --shiki-token-link: var(--compact-palette-blue);
-}
-
+/* Chat Markdown keeps the native Shiki renderer and reads the palette tokens
+   supplied by the theme override layer. These rules only tune the geometry. */
 body[data-dsh-compact-layout][data-dsh-compact-palette] [data-conversation-variant="main"] .md-code-block {
   --dsl-code-block-border-radius: 12px;
-  box-shadow: 0 0 0 1px var(--compact-palette-surface-0);
+  box-shadow: 0 0 0 1px var(--dsw-alias-border-l2, var(--compact-palette-surface-0));
 }
 
 body[data-dsh-compact-layout][data-dsh-compact-palette] [data-conversation-variant="main"]
   :is([class$="_markdown"], [class*="_markdown "]) blockquote {
-  border-inline-start-color: var(--compact-palette-surface-1);
+  border-inline-start-color: var(--dsw-alias-border-l4, var(--compact-palette-surface-1));
 }
 
 [data-dsh-compact-layout] [data-conversation-variant="main"][data-content-phase="hero"] {
@@ -490,20 +736,21 @@ body[data-dsh-compact-layout][data-dsh-compact-palette] [data-conversation-varia
 [data-dsh-compact-layout] [data-conversation-variant="main"] [data-composer-card] {
   max-width: min(var(--dsh-composer-card-max-width, 800px), 800px);
   --dsw-radius-panel: 24px;
-  --dsh-content-font-size-secondary: 12px;
   gap: 4px;
   padding-block-start: 7px;
-  border: 1px solid var(--compact-palette-surface-1);
+  border: 1px solid var(--dsw-alias-border-l4, var(--compact-palette-surface-1));
   border-radius: var(--dsw-radius-panel);
-  background: color-mix(in srgb, var(--compact-palette-surface-0) 65%, var(--compact-palette-base));
+  background: color-mix(in srgb,
+    var(--dsw-alias-bg-layer-2, var(--compact-palette-surface-0)) 65%,
+    var(--dsw-alias-bg-base, var(--compact-palette-base)));
   box-shadow: none;
-  font-size: 12px;
-  line-height: 19px;
 }
 
 [data-dsh-compact-layout] [data-conversation-variant="main"]
   [data-composer-card]:has([data-composer-input][contenteditable="true"]:focus) {
-  border-color: color-mix(in srgb, var(--compact-palette-blue) 55%, var(--compact-palette-surface-1));
+  border-color: color-mix(in srgb,
+    var(--dsw-alias-state-business-primary, var(--compact-palette-blue)) 55%,
+    var(--dsw-alias-border-l4, var(--compact-palette-surface-1)));
 }
 
 [data-dsh-compact-layout] [data-conversation-variant="main"]
@@ -511,14 +758,10 @@ body[data-dsh-compact-layout][data-dsh-compact-palette] [data-conversation-varia
   border-color: transparent;
 }
 
-[data-dsh-compact-layout] [data-conversation-variant="main"] [data-composer-card]
-  :is(button, select, [data-composer-input], textarea) {
-  font-size: 12px;
-}
-
 [data-dsh-compact-layout] [data-content-phase="hero"][data-conversation-variant="main"]
   [data-composer-card] [data-composer-input] {
-  /* Two 19 px placeholder lines plus the native 4 px top inset. */
+  /* A compact minimum for two placeholder lines at the default size; larger
+     user-selected font sizes still grow the field normally. */
   min-height: 42px;
 }
 
@@ -537,7 +780,7 @@ body[data-dsh-compact-layout][data-dsh-compact-palette] [data-conversation-varia
   button[class$="_add"] {
   border-radius: 8px;
   background: transparent;
-  color: var(--compact-palette-subtext-1);
+  color: var(--dsw-alias-label-secondary, var(--compact-palette-subtext-1));
 }
 
 [data-dsh-compact-layout] [data-conversation-variant="main"] [data-composer-card]
@@ -546,27 +789,27 @@ body[data-dsh-compact-layout][data-dsh-compact-palette] [data-conversation-varia
   box-sizing: border-box;
   padding: 3px;
   border-radius: 50%;
-  background-color: var(--compact-palette-blue);
+  background-color: var(--dsw-alias-button-primary-fill, var(--compact-palette-blue));
   background-clip: content-box;
-  color: var(--compact-palette-on-accent);
+  color: var(--dsw-alias-label-primary-inverted, var(--compact-palette-on-accent));
 }
 
 [data-dsh-compact-layout] [data-conversation-variant="main"] [data-composer-card]
   button[class$="_primary"]:disabled:not([data-sending]) {
-  background-color: var(--compact-palette-surface-1);
-  color: var(--compact-palette-subtext-0);
+  background-color: var(--dsw-alias-button-primary-dimmed, var(--compact-palette-surface-1));
+  color: var(--dsw-alias-label-tertiary, var(--compact-palette-subtext-0));
   opacity: 1;
 }
 
 @media (hover: hover) {
   [data-dsh-compact-layout] [data-conversation-variant="main"] [data-composer-card]
     button[class$="_add"]:hover:not(:disabled) {
-    background: var(--compact-palette-surface-1);
+    background: var(--dsw-alias-interactive-bg-active, var(--compact-palette-surface-1));
   }
 
   [data-dsh-compact-layout] [data-conversation-variant="main"] [data-composer-card]
     button[class$="_primary"]:hover:not(:disabled) {
-    background-color: var(--compact-palette-lavender);
+    background-color: var(--dsw-alias-button-primary-hover, var(--compact-palette-lavender));
   }
 }
 
@@ -602,7 +845,7 @@ body[data-dsh-compact-layout][data-dsh-compact-palette] [data-conversation-varia
 @media (hover: hover) {
   [data-dsh-compact-layout] :is([class$="_root"], [class*="_root "]):has([data-sidebar-scrollport])
     [class$="_newSession"]:hover {
-    background: var(--compact-palette-surface-0);
+    background: var(--dsw-alias-interactive-bg-hover, var(--compact-palette-surface-0));
   }
 
   [data-dsh-compact-layout] [data-row-key^="session:"]
@@ -708,10 +951,27 @@ body[data-dsh-compact-layout][data-dsh-compact-palette] [data-conversation-varia
       };
     }
 
+    const activeInstanceKey = Symbol.for('dsh-compact-layout.active-instance');
+    const pendingRestoreKey = Symbol.for('dsh-compact-layout.pending-restore');
+    const restoreDelayMs = 2000;
+
     return {
-      inject: ['slots', 'theme'],
+      inject: ['slots', 'theme', 'locale'],
       apply(ctx) {
         const theme = ctx.get('theme');
+        const locale = ctx.get('locale');
+        try {
+          const pending = window[pendingRestoreKey];
+          if (pending !== undefined) {
+            window.clearTimeout(pending.timer);
+            delete window[pendingRestoreKey];
+          }
+        } catch {
+          // No pending restore to cancel.
+        }
+        const instanceToken = {};
+        try { window[activeInstanceKey] = instanceToken; } catch { /* The UI still works without the global marker. */ }
+
         const storageKey = 'dsh-compact-layout.dark-palette';
         let darkPalette = 'macchiato';
         try {
@@ -720,6 +980,54 @@ body[data-dsh-compact-layout][data-dsh-compact-palette] [data-conversation-varia
         } catch {
           // A temporary renderer can still use a palette without local storage.
         }
+
+        const restoreKey = 'dsh-compact-layout.previous-appearance';
+        const builtinPreferences = new Set(['light', 'dark', 'system']);
+        let memoryRestoreRecord = null;
+        const readRestoreRecord = () => {
+          try {
+            const raw = window.localStorage.getItem(restoreKey);
+            if (raw !== null) {
+              const record = JSON.parse(raw);
+              if (record !== null && typeof record === 'object' &&
+                  typeof record.previous === 'string' && record.previous.length > 0 &&
+                  builtinPreferences.has(record.applied)) {
+                memoryRestoreRecord = { previous: record.previous, applied: record.applied };
+                return memoryRestoreRecord;
+              }
+            }
+          } catch {
+            // Storage is unavailable; fall back to the same-session record.
+          }
+          return memoryRestoreRecord;
+        };
+        const writeRestoreRecord = record => {
+          memoryRestoreRecord = record;
+          try {
+            window.localStorage.setItem(restoreKey, JSON.stringify(record));
+          } catch {
+            // The palette and same-session restore still work without storage.
+          }
+        };
+        const clearRestoreRecord = () => {
+          memoryRestoreRecord = null;
+          try { window.localStorage.removeItem(restoreKey); } catch { /* Nothing was persisted. */ }
+        };
+
+        let observedPreference = theme.getTheme().preference;
+        let ownThemeWrite = false;
+        let disposeThemeLayer = null;
+
+        const applyThemeLayer = () => {
+          const light = paletteTokens.latte;
+          const dark = paletteTokens[darkPalette];
+          const layer = {};
+          for (const name of new Set([...Object.keys(light), ...Object.keys(dark)])) {
+            layer[name] = { light: light[name] ?? dark[name], dark: dark[name] ?? light[name] };
+          }
+          // Calling again with the same source replaces the previous layer.
+          disposeThemeLayer = theme.overrideTokens('dsh-compact-layout', layer);
+        };
 
         const listeners = new Set();
         const getPalette = () => theme.getTheme().active.colorScheme === 'light' ? 'latte' : darkPalette;
@@ -733,13 +1041,77 @@ body[data-dsh-compact-layout][data-dsh-compact-palette] [data-conversation-varia
           listeners.add(listener);
           return () => { listeners.delete(listener); };
         };
+        const onThemeChange = () => {
+          const preference = theme.getTheme().preference;
+          if (!ownThemeWrite && preference !== observedPreference) {
+            // An explicit change from the native Appearance row or another
+            // plugin supersedes the preference our picker temporarily set.
+            clearRestoreRecord();
+          }
+          observedPreference = preference;
+          syncPalette();
+        };
+        const setThemePreference = preference => {
+          const current = theme.getTheme().preference;
+          if (current === preference) return;
+          const saved = readRestoreRecord();
+          if (saved !== null) {
+            writeRestoreRecord({ previous: saved.previous, applied: preference });
+          } else if (typeof current === 'string' && current.length > 0) {
+            writeRestoreRecord({ previous: current, applied: preference });
+          }
+          ownThemeWrite = true;
+          try {
+            theme.setTheme(preference);
+          } finally {
+            ownThemeWrite = false;
+          }
+        };
+        const selectPalette = choice => {
+          if (!Object.hasOwn(palettes, choice)) return;
+          if (choice !== 'latte' && darkPalette !== choice) {
+            darkPalette = choice;
+            try { window.localStorage.setItem(storageKey, choice); } catch { /* Live selection still works. */ }
+            applyThemeLayer();
+          }
+          setThemePreference(choice === 'latte' ? 'light' : 'dark');
+          syncPalette();
+        };
+        const translate = locale === undefined ? key => key : locale.bind('dsh-compact-layout');
+        if (locale !== undefined) {
+          ctx.effect(() => {
+            const disposeEnglish = locale.register('dsh-compact-layout', 'en', { current: 'current' });
+            const disposeChinese = locale.register('dsh-compact-layout', 'zh', { current: '当前' });
+            return () => {
+              disposeChinese();
+              disposeEnglish();
+            };
+          }, 'dsh-compact-layout: locale');
+        }
 
         function PaletteRow() {
           const selected = React.useSyncExternalStore(subscribe, getPalette);
           const [open, setOpen] = React.useState(false);
+          const currentLabel = translate('current');
+          const srOnly = {
+            position: 'absolute',
+            width: '1px',
+            height: '1px',
+            padding: 0,
+            margin: '-1px',
+            overflow: 'hidden',
+            clip: 'rect(0, 0, 0, 0)',
+            clipPath: 'inset(50%)',
+            whiteSpace: 'nowrap',
+            border: 0,
+          };
           const items = Object.entries(palettes).map(([id, palette]) => ({
             id,
-            label: palette.label,
+            label: id === selected
+              ? React.createElement('span', null,
+                palette.label,
+                React.createElement('span', { style: srOnly }, ` (${currentLabel})`))
+              : palette.label,
             icon: React.createElement('span', {
               'aria-hidden': true,
               'data-dsh-compact-palette-swatch': '',
@@ -775,12 +1147,7 @@ body[data-dsh-compact-layout][data-dsh-compact-palette] [data-conversation-varia
               onSelect(choice) {
                 if (!Object.hasOwn(palettes, choice)) return;
                 setOpen(false);
-                if (choice !== 'latte') {
-                  darkPalette = choice;
-                  try { window.localStorage.setItem(storageKey, choice); } catch { /* Live selection still works. */ }
-                }
-                theme.setTheme(choice === 'latte' ? 'light' : 'dark');
-                syncPalette();
+                selectPalette(choice);
               },
             }),
           );
@@ -797,15 +1164,79 @@ body[data-dsh-compact-layout][data-dsh-compact-palette] [data-conversation-varia
           style.dataset.dshPlugin = 'dsh-compact-layout';
           style.textContent = css;
           document.body.dataset.dshCompactLayout = '';
-          syncPalette();
           document.head.append(style);
-          const stopThemeListener = ctx.on('theme/change', syncPalette);
+          syncPalette();
+          const stopThemeListener = ctx.on('theme/change', onThemeChange);
+          applyThemeLayer();
           const stopSyncingSidebarRail = syncSidebarRail();
           const stopWatchingRightbar = watchRightbar(document.body);
           return () => {
             stopThemeListener();
             stopWatchingRightbar();
             stopSyncingSidebarRail();
+            disposeThemeLayer?.();
+            disposeThemeLayer = null;
+            try {
+              if (window[activeInstanceKey] === instanceToken) delete window[activeInstanceKey];
+            } catch {
+              // The global marker was unavailable; continue with the restore.
+            }
+            const anotherInstanceActive = (() => {
+              try { return window[activeInstanceKey] !== undefined; } catch { return false; }
+            })();
+            if (anotherInstanceActive) {
+              // HMR/reinstall already mounted the replacement instance. Keep
+              // its appearance preference and restore record untouched.
+            } else {
+              const restore = readRestoreRecord();
+              if (restore !== null) {
+                if (restore.previous === restore.applied) {
+                  clearRestoreRecord();
+                } else {
+                  const pending = (() => {
+                    try { return window[pendingRestoreKey]; } catch { return undefined; }
+                  })();
+                  if (pending !== undefined) {
+                    try { window.clearTimeout(pending.timer); } catch { /* Already gone. */ }
+                  }
+                  const token = {};
+                  const timer = window.setTimeout(() => {
+                    let current = null;
+                    try { current = window[pendingRestoreKey]; } catch { /* No global access. */ }
+                    if (current !== undefined && current.token !== token) return;
+                    try { delete window[pendingRestoreKey]; } catch { /* Nothing to clean. */ }
+                    let replaced = false;
+                    try { replaced = window[activeInstanceKey] !== undefined; } catch { /* Ignore. */ }
+                    if (replaced) return;
+                    const latest = readRestoreRecord();
+                    if (latest === null) return;
+                    if (theme.getTheme().preference === latest.applied) {
+                      ownThemeWrite = true;
+                      try {
+                        theme.setTheme(latest.previous);
+                      } catch {
+                        if (!builtinPreferences.has(latest.previous)) {
+                          try { theme.setTheme('system'); } catch { /* Host is shutting down. */ }
+                        }
+                      } finally {
+                        ownThemeWrite = false;
+                      }
+                    }
+                    clearRestoreRecord();
+                  }, restoreDelayMs);
+                  try {
+                    window[pendingRestoreKey] = { timer, token };
+                  } catch {
+                    // Without a shared window handle, restore synchronously.
+                    window.clearTimeout(timer);
+                    if (theme.getTheme().preference === restore.applied) {
+                      try { theme.setTheme(restore.previous); } catch { /* Host is gone. */ }
+                    }
+                    clearRestoreRecord();
+                  }
+                }
+              }
+            }
             style.remove();
             delete document.body.dataset.dshCompactLayout;
             delete document.body.dataset.dshCompactPalette;
