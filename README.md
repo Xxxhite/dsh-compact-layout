@@ -2,6 +2,20 @@
 
 DeepSeek Harness 的紧凑对话布局插件，同时提供 Catppuccin Latte、Frappé、Macchiato 和 Mocha 四套官方配色。当前版本针对 Harness `0.3.0-rc.2` 构建并验证，`engines.dsh` 暂时锁定到该版本；布局依赖宿主的内部 DOM 结构，升级 Harness 前请先检查兼容性。
 
+## 界面预览
+
+深色 Macchiato（折叠为图标栏，新会话页）：
+
+![深色 Macchiato 新会话页](assets/screenshots/dark-hero.png)
+
+浅色 Latte（折叠为图标栏，新会话页）：
+
+![浅色 Latte 新会话页](assets/screenshots/light-hero.png)
+
+「设置 → 常规 → Catppuccin」配色选择：
+
+![设置页 Catppuccin 配色菜单](assets/screenshots/settings-palette.png)
+
 ## 功能
 
 - 新会话页使用底部输入框，工作区和模式选择器移到主面板顶部，并隐藏点击空白处时播放的背景动画。
