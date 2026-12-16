@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Compact layout & Catppuccin",
+    "description": "Compacts the sidebar and composer, moves the workspace and mode selectors to the top of the main pane, and applies the Latte, Frappé, Macchiato, and Mocha Catppuccin palettes to the interface, Markdown, and code highlighting. Pick a palette under Settings → General → Catppuccin; choosing Latte or a dark palette switches the native appearance to the matching Light or Dark mode, while the native System appearance uses Latte for light and the last dark palette for dark. Native text-size settings are respected. Disabling the plugin restores the host layout and colors, and restores the native appearance preference it changed about two seconds later, unless you chose a new native appearance in the meantime. Hot reload and overwrite installs keep the current palette. Without local storage the appearance is restored for the current session but the dark palette is not remembered across restarts.",
+    "detail": "docs/DETAIL.md"
+  }
+}
