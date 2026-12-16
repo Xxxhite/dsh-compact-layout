@@ -190,7 +190,8 @@ window.__ModuleLoader__.load({
       const secondaryText = readableColor(c['subtext-1'], c.text, textGrounds);
       const tertiaryText = readableColor(c['subtext-0'], c.text, textGrounds);
       const captionText = readableColor(c.muted, c.text, textGrounds);
-      const linkColor = readableColor(c.blue, c.text, textGrounds);
+      const accentTint = mixHexColors(c.blue, c.base, 0.82);
+      const linkColor = readableColor(c.blue, c.text, [...textGrounds, accentTint]);
       const accentHover = mixHexColors(linkColor, c.text, 0.12);
       const warnTint = mixHexColors(c.peach, c.base, 0.82);
       const successTint = mixHexColors(c.green, c.base, 0.82);
@@ -232,7 +233,7 @@ window.__ModuleLoader__.load({
         '--dsw-specific-tip': c['surface-1'],
         '--dsw-specific-guide-hero': c['surface-0'],
         '--dsw-specific-sidebar-nav-item-active': c['surface-0'],
-        '--dsw-specific-sidebar-nav-item-active-accent': c['surface-1'],
+        '--dsw-specific-sidebar-nav-item-active-accent': mix(18, c.blue, c.base),
         '--dsw-specific-file-upload-track': alpha(8, c.text),
         '--dsw-specific-sidebar-right-flash': c.text,
 
@@ -259,33 +260,33 @@ window.__ModuleLoader__.load({
         '--dsw-alias-brand-primary-invert': c.text,
         '--dsw-alias-brand-text': c.text,
         '--dsw-alias-brand-primary-new-colorprimary-new-color': linkColor,
-        '--dsw-alias-button-elevated-fill': c['surface-0'],
+        '--dsw-alias-button-elevated-fill': c['surface-1'],
         '--dsw-alias-button-floating-fill': c.mantle,
         '--dsw-alias-button-floating-hover': c['surface-0'],
-        '--dsw-alias-interactive-bg-hover': c['surface-0'],
-        '--dsw-alias-interactive-bg-active': c['surface-1'],
+        '--dsw-alias-interactive-bg-hover': alpha(8, c.text),
+        '--dsw-alias-interactive-bg-active': alpha(14, c.text),
         '--dsw-alias-interactive-bg-hover-solid': c['surface-0'],
         '--dsw-alias-interactive-bg-hover-accent': alpha(22, c.blue),
         '--dsw-alias-interactive-bg-hover-danger': alpha(15, c.red),
-        '--dsw-alias-button-ghost-active-fill': c['surface-0'],
-        '--dsw-alias-button-ghost-active-border': c['surface-1'],
-        '--dsw-alias-button-ghost-active-hover': c['surface-1'],
+        '--dsw-alias-button-ghost-active-fill': alpha(10, c.text),
+        '--dsw-alias-button-ghost-active-border': alpha(20, c.text),
+        '--dsw-alias-button-ghost-active-hover': alpha(16, c.text),
         '--dsw-alias-button-primary-fill': linkColor,
         '--dsw-alias-button-primary-hover': accentHover,
-        '--dsw-alias-button-primary-dimmed': c['surface-0'],
+        '--dsw-alias-button-primary-dimmed': alpha(12, c.text),
         '--dsw-alias-button-info-fill': linkColor,
         '--dsw-alias-button-info-hover': accentHover,
         '--dsw-alias-button-contrast-fill': c.text,
-        '--dsw-alias-appearance-selected-fill': c['surface-0'],
-        '--dsw-alias-appearance-selected-border': c['surface-1'],
+        '--dsw-alias-appearance-selected-fill': alpha(10, c.text),
+        '--dsw-alias-appearance-selected-border': tertiaryText,
         '--dsw-focus-ring-color': focusRing,
 
         // Borders
-        '--dsw-alias-border-l1': c['surface-0'],
-        '--dsw-alias-border-l2': c['surface-0'],
-        '--dsw-alias-border-l3': c['surface-0'],
-        '--dsw-alias-border-l4': c['surface-1'],
-        '--dsw-alias-border-l2-darkmode-thin': c['surface-0'],
+        '--dsw-alias-border-l1': alpha(6, c.text),
+        '--dsw-alias-border-l2': alpha(12, c.text),
+        '--dsw-alias-border-l3': alpha(16, c.text),
+        '--dsw-alias-border-l4': alpha(22, c.text),
+        '--dsw-alias-border-l2-darkmode-thin': alpha(6, c.text),
         '--dsw-alias-border-selected': c['overlay-0'],
 
         // Cards, menus, and overlays
@@ -811,6 +812,30 @@ body[data-dsh-compact-layout][data-dsh-compact-palette] [data-conversation-varia
     button[class$="_primary"]:hover:not(:disabled) {
     background-color: var(--dsw-alias-button-primary-hover, var(--compact-palette-lavender));
   }
+}
+
+/* The question composer has no public state hooks. Colour the selected
+   option's number or checkbox with the accent so it stays distinguishable
+   from a hovered row, whose highlight remains neutral. */
+[data-dsh-compact-layout] [data-conversation-variant="main"] [class$="_optionSelected"] {
+  background-color: color-mix(in srgb, var(--dsw-alias-state-business-primary) 14%, transparent);
+  border-color: color-mix(in srgb, var(--dsw-alias-state-business-primary) 60%, transparent);
+}
+
+[data-dsh-compact-layout] [data-conversation-variant="main"]
+  [class$="_optionSelected"] > [class$="_option"] > [class$="_number"] {
+  background-color: var(--dsw-alias-state-business-primary);
+  color: var(--dsw-alias-label-primary-inverted);
+  font-weight: 600;
+}
+
+[data-dsh-compact-layout] [data-conversation-variant="main"] [class$="_checkboxChecked"] {
+  color: var(--dsw-alias-label-primary-inverted);
+}
+
+[data-dsh-compact-layout] [data-conversation-variant="main"] [class$="_checkboxChecked"]::before {
+  border-color: var(--dsw-alias-state-business-primary);
+  background-color: var(--dsw-alias-state-business-primary);
 }
 
 [data-dsh-compact-layout] :has(> [data-sidebar-scrollport]),
