@@ -516,9 +516,7 @@ html[data-windows-titlebar] [data-dsh-compact-layout] [class$="_sidebarCol"]
 
 @media (prefers-reduced-motion: no-preference) {
   html[data-windows-titlebar] [data-dsh-compact-layout] [data-dsh-compact-sidebar-opening] > [class$="_sidebarCol"]
-    [data-sidebar-animating] > :is([class$="_newSessionRow"], [class$="_scrollRegion"], [class$="_footArea"]),
-  html[data-windows-titlebar] [data-dsh-compact-layout] [data-dsh-compact-sidebar-opening] > [class$="_sidebarCol"]
-    [class$="_logoRow"] > :is([class$="_brand"], [class*="_brand "]) {
+    [data-sidebar-animating] > :is([class$="_newSessionRow"], [class$="_scrollRegion"], [class$="_footArea"]) {
     animation: compact-sidebar-content-in 115ms ease-out 60ms both;
   }
 }
